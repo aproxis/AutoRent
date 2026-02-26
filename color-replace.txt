@@ -1,0 +1,18 @@
+FIȘIERE RĂMASE DE ACTUALIZAT:
+
+CarDetailPage.tsx - 19 instanțe
+AboutPage.tsx - 3 instanțe  
+ContactPage.tsx - 5 instanțe
+LoginPage.tsx - 6 instanțe
+RegisterPage.tsx - 6 instanțe
+UserDashboard.tsx - 9 instanțe
+AdminDashboard.tsx - 5 instanțe
+
+TOTAL: 53 instanțe rămase
+
+Culori de înlocuit:
+#FF6B00 → #FE5001
+#ff8534 → #E54801
+#ff7a1a → #E54801
+
+Voi actualiza fiecare fișier acum...
